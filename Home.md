@@ -8,5 +8,6 @@ This is the place to document usage for all scripts you add to the Lab_shared_sc
 
 `#usage:`
 `perl transpose_nameout.pl infile`
+
 `#outputs a transposed outfile named infile_transposed`
 
