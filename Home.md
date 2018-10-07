@@ -4,10 +4,17 @@ This is the place to document usage for all scripts you add to the Lab_shared_sc
 
 ########################################################
 
-`##transpose_nameout.pl`
+`### transpose_nameout.pl`
 
-``#usage:``
-``perl transpose_nameout.pl infile``
+`## usage:`
 
-`#outputs a transposed outfile named infile_transposed`
+`perl transpose_nameout.pl infile`
+
+`# outputs a transposed outfile named infile_transposed`
+
+`###  grep_list.pl`
+
+`## usage:`
+
+`perl grep_list.pl list_to_grep file_to_grep_from outfile_name use_grep_w_0_or_1`
 
