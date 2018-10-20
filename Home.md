@@ -18,3 +18,12 @@ This is the place to document usage for all scripts you add to the Lab_shared_sc
 
 `perl grep_list.pl list_to_grep file_to_grep_from outfile_name use_grep_w_0_or_1`
 
+`### getScaffLengthDist.pl`
+
+`## usage:
+
+perl getScaffLengthDist.pl fasta_file min_contig_size print_contigs_greater_than_minsize_0_1
+
+
+
+`
